@@ -1,0 +1,17 @@
+{
+  "name": "brianfde",
+  "owner": {
+    "name": "BrianFDE",
+    "url": "https://www.youtube.com/@BrianFDE"
+  },
+  "plugins": [
+    {
+      "name": "3d-product-configurator",
+      "source": "./",
+      "description": "Build a 3D product configurator as a plain web page: the product drawn from code, options, price, take-apart view, and a browser checker."
+    }
+  ],
+  "metadata": {
+    "description": "Free Claude skills from the Brian FDE channel."
+  }
+}

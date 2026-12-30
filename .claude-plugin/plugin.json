@@ -1,0 +1,8 @@
+{
+  "name": "3d-product-configurator",
+  "description": "Build a 3D product configurator as a plain web page: the product drawn from code, options, price, take-apart view, and a browser checker.",
+  "version": "0.1.0",
+  "author": { "name": "BrianFDE", "url": "https://www.youtube.com/@BrianFDE" },
+  "license": "MIT",
+  "keywords": ["3d", "three.js", "configurator", "ecommerce", "product"]
+}

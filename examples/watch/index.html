@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D configurator</title>
+<link rel="stylesheet" href="style.css">
+<!-- three.js loads from a CDN, so the page needs internet. No build step. -->
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<main id="stage">
+  <canvas id="gl" tabindex="0" aria-label="The product in 3D. Drag to turn it, scroll or pinch to zoom."></canvas>
+  <img id="trace" alt="" hidden>
+  <header id="top"><p id="brand"></p><h1 id="name"></h1></header>
+  <div id="tools">
+    <button type="button" id="apart" aria-pressed="false">Take apart</button>
+    <button type="button" id="film">Play build</button>
+    <button type="button" id="spin" aria-pressed="false">Spin</button>
+    <button type="button" id="shot">Picture</button>
+    <button type="button" id="share">Copy link</button>
+  </div>
+  <p id="say" role="status" aria-live="polite"></p>
+</main>
+<aside id="panel" aria-label="Options">
+  <div id="groups"></div>
+  <details id="bill"><summary>What's in this build</summary><ul id="lines"></ul></details>
+  <footer id="sum">
+    <div><strong id="price"></strong><span id="weight"></span></div>
+    <a id="order" hidden target="_blank" rel="noopener"></a>
+  </footer>
+  <p id="note"></p>
+</aside>
+<script type="module" src="app.js"></script>
+</body>
+</html>
